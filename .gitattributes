@@ -1,0 +1,10 @@
+# Preserve the exact bytes used for the published snapshot checksums.
+data/*.csv -text whitespace=cr-at-eol
+data/*.geojson -text
+data/*.json -text whitespace=cr-at-eol
+*.bat text eol=crlf
+*.md text eol=lf
+*.png binary
+*.docx binary
+*.pptx binary
+*.pdf binary

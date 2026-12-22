@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "browser": "Chrome via Playwright",
+  "viewport": [
+    1440,
+    950
+  ],
+  "checks": [
+    "normal Windows launch",
+    "header",
+    "map",
+    "chat"
+  ]
+}

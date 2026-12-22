@@ -1,0 +1,13 @@
+﻿streamlit==1.51.0
+streamlit-folium==0.25.3
+geopandas==1.1.1
+shapely==2.1.2
+pyproj==3.7.2
+plotly==6.4.0
+mcp==1.22.0
+pytest==9.0.1
+python-docx==1.2.0
+reportlab==4.4.5
+pypdf==6.3.0
+playwright==1.56.0
+beautifulsoup4==4.14.2

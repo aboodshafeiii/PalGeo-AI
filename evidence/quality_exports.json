@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "browser": "Chrome via Playwright",
+  "viewport": [
+    1440,
+    950
+  ],
+  "checks": [
+    "normal Windows launch",
+    "header",
+    "map",
+    "chat",
+    "MCP direct analysis",
+    "GeoJSON control",
+    "Arabic layout",
+    "CSV and GeoJSON downloaded and parsed",
+    "dark browser preference"
+  ]
+}

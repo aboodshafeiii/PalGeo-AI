@@ -1,0 +1,794 @@
+code,geography,name_ar,geography_type,period,value,indicator,unit,data_type,source,published,source_table,pdf_page
+301810,Ramallah,رام الله,locality,2017,38660,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2018,39512,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2019,40375,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2020,41246,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2021,42122,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2022,42999,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2023,43880,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2024,44762,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2025,45644,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2026,46528,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2017,45576,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2018,46581,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2019,47599,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2020,48625,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2021,49657,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2022,50692,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2023,51730,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2024,52770,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2025,53810,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301790,Al Bireh,البيرة,locality,2026,54853,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2017,326008,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2018,333194,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2019,340475,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2020,347818,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2021,355202,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2022,362602,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2023,370030,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2024,377465,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2025,384903,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2026,392363,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2017,1941,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2018,1984,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2019,2027,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2020,2071,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2021,2115,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2022,2159,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2023,2203,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2024,2247,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2025,2292,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301470,Kafr 'Ein,,locality,2026,2336,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2017,4297,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2018,4392,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2019,4488,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2020,4585,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2021,4682,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2022,4780,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2023,4878,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2024,4976,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2025,5074,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301471,Beit Reema,,locality,2026,5172,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2017,1677,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2018,1714,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2019,1752,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2020,1790,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2021,1828,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2022,1866,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2023,1904,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2024,1942,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2025,1980,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301472,Deir Ghassana,,locality,2026,2019,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2017,3080,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2018,3148,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2019,3217,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2020,3286,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2021,3356,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2022,3426,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2023,3496,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2024,3566,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2025,3636,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301475,A’rura,,locality,2026,3707,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2017,2443,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2018,2496,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2019,2551,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2020,2606,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2021,2661,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2022,2717,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2023,2772,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2024,2828,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2025,2884,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301490,Turmusa’yya,,locality,2026,2940,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2017,1552,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2018,1587,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2019,1621,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2020,1656,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2021,1691,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2022,1727,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2023,1762,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2024,1797,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2025,1833,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301495,Al Lubban al Gharbi,,locality,2026,1868,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2017,5692,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2018,5818,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2019,5945,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2020,6073,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2021,6202,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2022,6331,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2023,6461,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2024,6591,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2025,6721,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301500,Sinjil,,locality,2026,6851,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2017,2140,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2018,2187,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2019,2235,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2020,2283,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2021,2332,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2022,2381,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2023,2429,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2024,2478,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2025,2527,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301505,Deir as Sudan,,locality,2026,2576,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2017,3151,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2018,3221,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2019,3291,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2020,3362,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2021,3434,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2022,3505,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2023,3577,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2024,3649,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2025,3721,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301515,Rantis,,locality,2026,3793,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2017,627,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2018,640,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2019,654,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2020,668,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2021,683,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2022,697,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2023,711,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2024,725,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2025,740,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301520,Jilijliya,,locality,2026,754,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2017,1390,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2018,1420,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2019,1452,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2020,1483,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2021,1514,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2022,1546,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2023,1578,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2024,1609,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2025,1641,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301525,A’jjul,,locality,2026,1673,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2017,2847,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2018,2910,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2019,2973,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2020,3038,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2021,3102,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2022,3167,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2023,3232,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2024,3296,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2025,3361,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301530,Al Mughayyir,,locality,2026,3427,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2017,2134,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2018,2181,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2019,2229,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2020,2277,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2021,2325,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2022,2374,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2023,2423,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2024,2471,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2025,2520,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301535,A’bud,,locality,2026,2569,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2017,517,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2018,529,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2019,540,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2020,552,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2021,564,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2022,576,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2023,587,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2024,599,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2025,611,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301540,An Nabi Salih,,locality,2026,623,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2017,4356,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2018,4452,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2019,4549,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2020,4647,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2021,4746,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2022,4845,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2023,4944,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2024,5043,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2025,5143,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301545,Khirbet Abu Falah,,locality,2026,5242,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2017,704,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2018,719,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2019,735,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2020,751,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2021,767,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2022,783,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2023,799,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2024,815,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2025,831,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301546,Rawabi,,locality,2026,847,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2017,675,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2018,690,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2019,705,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2020,720,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2021,736,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2022,751,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2023,766,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2024,782,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2025,797,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301550,Umm Safa,,locality,2026,812,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2017,4028,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2018,4117,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2019,4206,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2020,4297,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2021,4388,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2022,4480,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2023,4572,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2024,4663,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2025,4755,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301555,Al Mazra'a ash Sharqiya,,locality,2026,4848,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2017,868,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2018,888,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2019,907,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2020,926,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2021,946,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2022,966,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2023,986,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2024,1005,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2025,1025,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301560,Deir Nidham,,locality,2026,1045,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2017,2470,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2018,2525,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2019,2580,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2020,2636,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2021,2692,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2022,2748,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2023,2804,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2024,2860,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2025,2917,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301565,A’tara,,locality,2026,2973,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2017,4196,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2018,4289,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2019,4382,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2020,4477,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2021,4572,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2022,4667,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2023,4763,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2024,4859,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2025,4954,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301570,Deir Abu Masha’al,,locality,2026,5050,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2017,155,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2018,158,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2019,162,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2020,165,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2021,168,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2022,172,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2023,176,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2024,179,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2025,183,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301575,Jibiya,,locality,2026,186,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2017,578,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2018,591,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2019,604,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2020,617,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2021,630,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2022,643,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2023,656,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2024,669,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2025,682,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301585,Burham,,locality,2026,696,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2017,2920,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2018,2985,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2019,3050,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2020,3116,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2021,3182,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2022,3248,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2023,3315,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2024,3381,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2025,3448,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301590,Kafr Malik,,locality,2026,3515,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2017,5412,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2018,5531,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2019,5652,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2020,5774,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2021,5896,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2022,6019,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2023,6142,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2024,6266,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2025,6389,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301595,Shuqba,,locality,2026,6513,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2017,4283,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2018,4377,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2019,4473,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2020,4569,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2021,4666,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2022,4763,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2023,4861,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2024,4958,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2025,5056,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301600,Kobar,,locality,2026,5154,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2017,6037,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2018,6170,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2019,6305,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2020,6441,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2021,6578,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2022,6715,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2023,6852,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2024,6990,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2025,7128,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301605,Qibya,,locality,2026,7266,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2017,6287,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2018,6426,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2019,6566,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2020,6708,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2021,6850,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2022,6993,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2023,7136,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2024,7279,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2025,7423,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301610,Silwad,,locality,2026,7567,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2017,570,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2018,583,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2019,595,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2020,608,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2021,621,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2022,634,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2023,647,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2024,660,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2025,673,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301615,Yabrud,,locality,2026,686,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2017,3435,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2018,3511,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2019,3587,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2020,3665,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2021,3743,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2022,3821,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2023,3899,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2024,3977,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2025,4055,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301620,Beitillu,,locality,2026,4134,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2017,1126,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2018,1151,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2019,1176,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2020,1201,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2021,1227,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2022,1253,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2023,1278,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2024,1304,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2025,1330,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301625,Shabtin,,locality,2026,1355,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2017,1650,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2018,1686,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2019,1723,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2020,1760,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2021,1797,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2022,1835,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2023,1872,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2024,1910,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2025,1948,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301630,Jammala,,locality,2026,1985,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2017,5827,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2018,5955,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2019,6086,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2020,6217,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2021,6349,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2022,6481,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2023,6614,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2024,6747,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2025,6880,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301635,Birzeit,,locality,2026,7013,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2017,207,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2018,212,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2019,216,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2020,221,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2021,226,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2022,230,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2023,235,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2024,240,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2025,245,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301636,Ad Doha,,locality,2026,249,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2017,917,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2018,937,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2019,958,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2020,978,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2021,999,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2022,1020,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2023,1041,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2024,1062,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2025,1083,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301640,'Ein Siniya,,locality,2026,1104,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2017,452,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2018,462,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2019,472,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2020,482,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2021,493,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2022,503,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2023,513,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2024,523,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2025,534,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301645,Silwad Camp,,locality,2026,544,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2017,4430,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2018,4528,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2019,4627,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2020,4727,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2021,4827,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2022,4928,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2023,5028,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2024,5129,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2025,5231,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301650,Deir Jarir,,locality,2026,5332,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2017,3324,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2018,3397,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2019,3471,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2020,3546,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2021,3622,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2022,3697,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2023,3773,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2024,3849,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2025,3924,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301655,Deir A’mmar,,locality,2026,4000,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2017,1868,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2018,1909,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2019,1951,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2020,1993,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2021,2035,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2022,2077,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2023,2120,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2024,2162,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2025,2205,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301660,Deir A’mmar Camp,,locality,2026,2248,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2017,1582,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2018,1617,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2019,1652,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2020,1688,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2021,1724,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2022,1760,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2023,1796,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2024,1832,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2025,1868,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301665,Budrus,,locality,2026,1904,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2017,2417,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2018,2470,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2019,2524,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2020,2579,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2021,2633,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2022,2688,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2023,2743,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2024,2798,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2025,2853,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301670,Abu Shukheidim,,locality,2026,2909,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2017,2894,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2018,2957,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2019,3022,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2020,3087,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2021,3153,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2022,3218,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2023,3284,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2024,3350,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2025,3416,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301675,Jifna,,locality,2026,3483,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2017,3006,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2018,3072,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2019,3139,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2020,3207,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2021,3275,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2022,3343,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2023,3412,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2024,3480,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2025,3549,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301680,Dura al Qar',,locality,2026,3617,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2017,1328,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2018,1358,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2019,1387,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2020,1417,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2021,1447,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2022,1477,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2023,1508,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2024,1538,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2025,1568,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301685,At Tayba,,locality,2026,1599,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2017,5135,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2018,5248,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2019,5363,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2020,5479,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2021,5595,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2022,5711,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2023,5828,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2024,5946,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2025,6063,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301695,Al Mazra’a al Qibliya,,locality,2026,6180,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2017,8130,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2018,8309,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2019,8491,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2020,8674,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2021,8858,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2022,9042,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2023,9228,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2024,9413,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2025,9599,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301700,Al Jalazun Camp,,locality,2026,9785,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2017,2218,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2018,2266,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2019,2316,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2020,2366,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2021,2416,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2022,2467,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2023,2517,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2024,2568,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2025,2618,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301705,Abu Qash,,locality,2026,2669,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2017,2431,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2018,2484,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2019,2539,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2020,2593,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2021,2648,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2022,2704,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2023,2759,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2024,2814,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2025,2870,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301710,Deir Qaddis,,locality,2026,2925,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2017,5074,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2018,5185,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2019,5299,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2020,5413,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2021,5528,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2022,5643,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2023,5759,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2024,5874,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2025,5990,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301715,Ni'lin,,locality,2026,6106,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2017,2493,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2018,2548,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2019,2604,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2020,2660,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2021,2716,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2022,2773,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2023,2830,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2024,2887,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2025,2944,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301720,'Ein Yabrud,,locality,2026,3001,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2017,3441,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2018,3517,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2019,3594,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2020,3671,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2021,3749,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2022,3827,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2023,3906,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2024,3984,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2025,4063,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301725,Kharbatha Bani Harith,,locality,2026,4141,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2017,1939,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2018,1982,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2019,2025,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2020,2069,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2021,2113,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2022,2157,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2023,2201,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2024,2245,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2025,2289,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301730,Ras Karkar,,locality,2026,2334,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2017,1297,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2018,1325,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2019,1354,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2020,1383,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2021,1413,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2022,1442,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2023,1472,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2024,1501,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2025,1531,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301735,Surda,,locality,2026,1561,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2017,1285,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2018,1313,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2019,1342,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2020,1371,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2021,1400,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2022,1429,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2023,1458,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2024,1488,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2025,1517,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301740,Al Janiya,,locality,2026,1546,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2017,1520,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2018,1553,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2019,1587,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2020,1621,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2021,1656,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2022,1690,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2023,1725,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2024,1760,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2025,1794,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301745,Al Midya,,locality,2026,1829,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2017,2384,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2018,2437,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2019,2490,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2020,2544,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2021,2598,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2022,2652,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2023,2706,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2024,2760,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2025,2815,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301750,Rammun,,locality,2026,2869,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2017,4619,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2018,4720,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2019,4824,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2020,4928,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2021,5032,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2022,5137,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2023,5242,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2024,5348,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2025,5453,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301755,Kafr Ni'ma,,locality,2026,5559,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2017,2118,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2018,2165,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2019,2212,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2020,2260,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2021,2308,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2022,2356,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2023,2405,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2024,2453,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2025,2501,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301760,Bil'in,,locality,2026,2550,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2017,2223,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2018,2272,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2019,2321,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2020,2371,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2021,2422,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2022,2472,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2023,2523,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2024,2573,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2025,2624,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301765,Beitin,,locality,2026,2675,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2017,715,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2018,730,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2019,746,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2020,763,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2021,779,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2022,795,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2023,811,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2024,828,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2025,844,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301770,'Ein Qiniya,,locality,2026,860,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2017,823,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2018,841,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2019,859,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2020,878,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2021,896,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2022,915,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2023,934,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2024,953,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2025,971,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301775,Badiw al Mua’rrajat,,locality,2026,990,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2017,2568,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2018,2624,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2019,2681,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2020,2739,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2021,2797,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2022,2856,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2023,2914,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2024,2973,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2025,3031,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301780,Deir Ibzi',,locality,2026,3090,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2017,4133,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2018,4224,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2019,4316,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2020,4409,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2021,4503,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2022,4597,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2023,4691,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2024,4785,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2025,4879,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301785,Deir Dibwan,,locality,2026,4974,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2017,1759,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2018,1797,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2019,1837,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2020,1876,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2021,1916,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2022,1956,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2023,1996,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2024,2036,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2025,2076,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301800,‘Ein A’rik,,locality,2026,2117,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2017,4336,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2018,4432,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2019,4528,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2020,4626,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2021,4724,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2022,4823,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2023,4922,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2024,5020,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2025,5119,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301805,Saffa,,locality,2026,5219,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2017,2029,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2018,2074,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2019,2119,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2020,2165,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2021,2211,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2022,2257,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2023,2303,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2024,2350,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2025,2396,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301815,Burqa,,locality,2026,2442,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2017,4996,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2018,5106,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2019,5218,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2020,5331,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2021,5444,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2022,5557,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2023,5671,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2024,5785,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2025,5899,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301820,Beit 'Ur at Tahta,,locality,2026,6013,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2017,26373,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2018,26955,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2019,27544,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2020,28138,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2021,28735,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2022,29334,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2023,29934,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2024,30536,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2025,31138,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301825,Beituniya,,locality,2026,31741,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2017,4684,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2018,4787,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2019,4892,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2020,4997,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2021,5103,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2022,5210,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2023,5317,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2024,5423,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2025,5530,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301830,Al Ama’ri Camp,,locality,2026,5637,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2017,916,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2018,936,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2019,957,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2020,977,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2021,998,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2022,1019,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2023,1040,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2024,1061,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2025,1081,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301835,Qaddura Camp,,locality,2026,1102,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2017,3314,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2018,3387,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2019,3461,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2020,3536,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2021,3611,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2022,3686,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2023,3761,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2024,3837,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2025,3913,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301850,Beit Sira,,locality,2026,3989,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2017,6311,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2018,6450,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2019,6591,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2020,6733,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2021,6876,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2022,7019,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2023,7163,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2024,7307,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2025,7451,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301855,Kharbatha al Misbah,,locality,2026,7595,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2017,1040,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2018,1063,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2019,1086,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2020,1109,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2021,1133,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2022,1157,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2023,1180,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2024,1204,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2025,1228,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301860,Beit 'Ur al Fauqa,,locality,2026,1252,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2017,1491,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2018,1524,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2019,1557,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2020,1591,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2021,1624,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2022,1658,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2023,1692,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2024,1726,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2025,1760,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301890,At Tira,,locality,2026,1794,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2017,9223,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2018,9427,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2019,9633,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2020,9840,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2021,10049,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2022,10259,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2023,10469,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2024,10679,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2025,10890,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301895,Beit Liqya,,locality,2026,11101,population_projection,persons,projection,https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2021-05-30
+301810,Ramallah,رام الله,locality,2017,37138,census_population,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,51
+301810,Ramallah,رام الله,locality,2017,3765,age_5_9,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,51
+301810,Ramallah,رام الله,locality,2017,3493,age_10_14,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,51
+301790,Al Bireh,البيرة,locality,2017,43775,census_population,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,50
+301790,Al Bireh,البيرة,locality,2017,4709,age_5_9,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,50
+301790,Al Bireh,البيرة,locality,2017,4377,age_10_14,persons,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 2,50
+301810,Ramallah,رام الله,locality,2017,8918,occupied_housing_units,housing units,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 20,120
+301810,Ramallah,رام الله,locality,2017,7280,occupied_apartments,housing units,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 20,120
+301790,Al Bireh,البيرة,locality,2017,10102,occupied_housing_units,housing units,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 20,119
+301790,Al Bireh,البيرة,locality,2017,8220,occupied_apartments,housing units,census,https://www.pcbs.gov.ps/Downloads/book2415.pdf,2019-02,Table 20,119
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2017,70188,occupied_housing_units,housing units,census,https://www.pcbs.gov.ps/downloads/book2383.pdf,2018,Table 22,104
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2017,44591,occupied_apartments,housing units,census,https://www.pcbs.gov.ps/downloads/book2383.pdf,2018,Table 22,104
+,Ramallah & Al-Bireh Governorate,محافظة رام الله والبيرة,governorate,2024/2025,78357,basic_stage_enrolment,students,administrative statistics,https://pcbs.gov.ps/Portals/_Rainbow/Documents/Basic_Students_en.html,,"All supervising authorities, both sexes",

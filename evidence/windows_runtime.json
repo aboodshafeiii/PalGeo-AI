@@ -1,0 +1,26 @@
+{
+  "platform": "Windows",
+  "affected_subprocess": "QGIS 3.44.15 standalone Python 3.12 verification",
+  "controlled_reproduction": {
+    "exit_hex": "0xC0000005",
+    "exception": "Windows fatal exception: access violation",
+    "phase": "QGIS native shutdown"
+  },
+  "cause": "QgsVectorLayer and provider-backed objects outlived the provider registry shutdown.",
+  "correction": "Release verification-owned objects, clear the project, then call exitQgis.",
+  "corrected_qgis_exit_codes": [
+    0,
+    0
+  ],
+  "streamlit_app_harness": {
+    "status": "pass",
+    "checks": [
+      "startup",
+      "MCP discovery and invocation",
+      "result rendering"
+    ],
+    "exceptions": 0
+  },
+  "quality_release_qgis_exit_code": 0,
+  "quality_release_qgis_checks": 10
+}

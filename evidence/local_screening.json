@@ -1,0 +1,83 @@
+[
+  {
+    "distance_m": 500,
+    "status": "ok",
+    "rows": [
+      {
+        "threshold_m": 500,
+        "area_m2": 1711722.91,
+        "dunams": 1711.7229,
+        "percent_of_study_area": 5.542
+      }
+    ],
+    "warnings": [
+      "OSM records mapped features only. Facility distances are straight-line distances to mapped geometries.",
+      "Preliminary screening requires municipal review.",
+      "No applicable planning passage was indexed."
+    ],
+    "result_features": 261,
+    "zoom_locality": null
+  },
+  {
+    "distance_m": 800,
+    "status": "ok",
+    "rows": [
+      {
+        "threshold_m": 800,
+        "area_m2": 963403.63,
+        "dunams": 963.4036,
+        "percent_of_study_area": 3.119
+      },
+      {
+        "code": "301790",
+        "geography": "Al Bireh",
+        "name_ar": "البيرة",
+        "geography_type": "locality",
+        "period": "2026",
+        "value": 54853,
+        "indicator": "population_projection",
+        "unit": "persons",
+        "data_type": "projection",
+        "source": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+        "published": "2021-05-30",
+        "source_table": null,
+        "pdf_page": null,
+        "start_year": 2020,
+        "end_year": 2026,
+        "start_population": 48625,
+        "absolute_growth": 6228,
+        "percentage_growth": 12.80822622107969,
+        "uncovered_residential_m2": 14.88
+      },
+      {
+        "code": "301810",
+        "geography": "Ramallah",
+        "name_ar": "رام الله",
+        "geography_type": "locality",
+        "period": "2026",
+        "value": 46528,
+        "indicator": "population_projection",
+        "unit": "persons",
+        "data_type": "projection",
+        "source": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+        "published": "2021-05-30",
+        "source_table": null,
+        "pdf_page": null,
+        "start_year": 2020,
+        "end_year": 2026,
+        "start_population": 41246,
+        "absolute_growth": 5282,
+        "percentage_growth": 12.806090287543034,
+        "uncovered_residential_m2": 950734.63
+      }
+    ],
+    "warnings": [
+      "OSM records mapped features only. Facility distances are straight-line distances to mapped geometries.",
+      "Preliminary screening requires municipal review.",
+      "Growth totals refer to the published localities. Boundary vintage is unconfirmed.",
+      "No applicable planning passage was indexed."
+    ],
+    "result_features": 1,
+    "zoom_locality": "Al Bireh"
+  }
+]

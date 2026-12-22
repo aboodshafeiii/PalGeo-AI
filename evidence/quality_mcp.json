@@ -1,0 +1,176 @@
+{
+  "compare_housing": {
+    "rows": [
+      {
+        "code": "301790",
+        "geography": "Al Bireh",
+        "name_ar": "البيرة",
+        "geography_type": "locality",
+        "period": "2017",
+        "value": 81.37002573747772,
+        "indicator": "occupied_apartment_share",
+        "unit": "percent",
+        "data_type": "census",
+        "source": "https://www.pcbs.gov.ps/Downloads/book2415.pdf",
+        "published": "2019-02",
+        "source_table": "Table 20",
+        "pdf_page": "119",
+        "occupied_units": 10102,
+        "apartments": 8220,
+        "residential_m2": 787.57,
+        "footprint_m2": 1671852.59,
+        "plan_coverage_pct": 0.06,
+        "footprint_coverage_pct": 58.52
+      },
+      {
+        "code": "301810",
+        "geography": "Ramallah",
+        "name_ar": "رام الله",
+        "geography_type": "locality",
+        "period": "2017",
+        "value": 81.63265306122449,
+        "indicator": "occupied_apartment_share",
+        "unit": "percent",
+        "data_type": "census",
+        "source": "https://www.pcbs.gov.ps/Downloads/book2415.pdf",
+        "published": "2019-02",
+        "source_table": "Table 20",
+        "pdf_page": "120",
+        "occupied_units": 8918,
+        "apartments": 7280,
+        "residential_m2": 5951203.04,
+        "footprint_m2": 1626209.47,
+        "plan_coverage_pct": 82.03,
+        "footprint_coverage_pct": 76.77
+      }
+    ],
+    "feature_count": 840,
+    "warnings": [
+      "Census counts apply to whole localities. Spatial measures describe only mapped coverage."
+    ],
+    "passages": [
+      [
+        "Palestinian local-authority building and planning regulation, Decision 6/2011 (consolidated)",
+        "40",
+        null
+      ],
+      [
+        "Palestinian local-authority building and planning regulation, Decision 6/2011 (consolidated)",
+        "44",
+        null
+      ],
+      [
+        "Structural Plan of Ramallah City 2023 — General Classifications",
+        null,
+        1
+      ],
+      [
+        "Palestinian local-authority building and planning regulation, Decision 6/2011 (consolidated)",
+        "42",
+        null
+      ]
+    ]
+  },
+  "compare_green_space": {
+    "rows": [
+      {
+        "code": "301790",
+        "geography": "Al Bireh",
+        "name_ar": "البيرة",
+        "geography_type": "locality",
+        "period": "2026",
+        "value": 54853,
+        "indicator": "population_projection",
+        "unit": "persons",
+        "data_type": "projection",
+        "source": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+        "published": "2021-05-30",
+        "source_table": null,
+        "pdf_page": null,
+        "planned_green_m2": 95.92,
+        "park_overlap_m2": 0.0,
+        "plan_coverage_pct": 0.057,
+        "green_m2_per_resident": null
+      },
+      {
+        "code": "301810",
+        "geography": "Ramallah",
+        "name_ar": "رام الله",
+        "geography_type": "locality",
+        "period": "2026",
+        "value": 46528,
+        "indicator": "population_projection",
+        "unit": "persons",
+        "data_type": "projection",
+        "source": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+        "published": "2021-05-30",
+        "source_table": null,
+        "pdf_page": null,
+        "planned_green_m2": 121369.13,
+        "park_overlap_m2": 16834.75,
+        "plan_coverage_pct": 82.029,
+        "green_m2_per_resident": null
+      }
+    ],
+    "feature_count": 124,
+    "warnings": [
+      "Per-resident rates are withheld when the plan covers less than 99.9% of the published locality. Park overlap uses mapped polygon geometry only."
+    ],
+    "passages": [
+      [
+        "Structural Plan of Ramallah City 2023 — General Classifications",
+        null,
+        1
+      ]
+    ]
+  },
+  "planned_road_intersection": {
+    "rows": [
+      {
+        "length_km": 56.114
+      }
+    ],
+    "feature_count": 899,
+    "warnings": [
+      "The official layer is mapped linework. Corridor widths and legal status are unconfirmed."
+    ],
+    "passages": []
+  },
+  "walking_route": {
+    "rows": [
+      {
+        "name": "Science House",
+        "name_ar": "دار العلوم",
+        "facility_type": "school",
+        "network_distance_m": 252.29,
+        "origin_snap_m": 4.57,
+        "destination_snap_m": 23.72,
+        "category": "walking_route"
+      }
+    ],
+    "feature_count": 1,
+    "warnings": [
+      "Network distance follows mapped links. Snap gaps are reported separately; access and entrances require field checking."
+    ],
+    "passages": []
+  },
+  "search_planning_documents": {
+    "rows": [],
+    "feature_count": 0,
+    "warnings": [
+      "National regulatory context. Applicability to a specific site or local plan must be confirmed by the municipality."
+    ],
+    "passages": [
+      [
+        "Palestinian local-authority building and planning regulation, Decision 6/2011 (consolidated)",
+        "40",
+        null
+      ],
+      [
+        "Palestinian local-authority building and planning regulation, Decision 6/2011 (consolidated)",
+        "41",
+        null
+      ]
+    ]
+  }
+}

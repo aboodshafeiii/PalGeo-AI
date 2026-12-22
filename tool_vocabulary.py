@@ -1,0 +1,22 @@
+"""Bilingual tool vocabulary used as context for model selection."""
+HINTS = {
+ "query_land_use":"تصنيف الأرض واستعمالها عند نقطة، عرض فئات السكن والتجارة، أكبر مساحات خضراء | zoning at point, show categories, largest green polygons",
+ "calculate_land_use_areas":"مساحة ونسبة كل استعمال، أكثر من تصنيف في موقع مرسوم | area, share, percentage, multiple designations",
+ "parcel_lookup":"قطعة أرض، حوض، رقم قطعة، بحث عقاري | cadastral parcel, block, plot number",
+ "planned_road_intersection":"شارع مخطط، طرق مقترحة، تقاطع حدود الموقع | proposed road lines intersect drawn area",
+ "find_nearby_facilities":"مدارس أو مرافق ضمن مسافة من النقطة | facilities within a stated straight-line distance",
+ "find_nearest_facility":"أقرب مستشفى أو عيادة أو مدرسة، مسافة خط مستقيم | closest facility by straight line",
+ "count_facilities":"عدد المدارس والحدائق والملاعب والصيدليات | count mapped schools parks playgrounds pharmacies",
+ "calculate_road_lengths":"أطوال الشوارع بالكيلومتر حسب النوع | length of existing roads by type",
+ "calculate_building_coverage":"مساحة تغطية البنايات، حسب استعمال مخطط، مباني ضمن حرم طريق | footprint area, by designation, buildings near selected road",
+ "walking_route":"أقصر طريق مشي، مسار سير إلى مدرسة أو عيادة | pedestrian route, directions on foot",
+ "find_residential_areas_outside_school_buffers":"السكن المخطط خارج نطاق، أبعد من المدارس أو العيادات، تحديث مسافة | planned residential land beyond school or clinic buffers",
+ "search_planning_documents":"معنى سكن ب، شروط وأحكام المخطط واللوائح ونص المادة | regulations, planning provisions, meaning of designation",
+ "get_population_projection":"عدد السكان المتوقع لمكان وسنة | projected population for locality and year",
+ "compare_population_growth":"مقارنة النمو السكاني بين التجمعات خلال فترة | compare projected growth by locality",
+ "get_pcbs_indicator":"نسبة الأطفال عمر 5 إلى 14، حصة الشقق المأهولة، تعداد | population age share or occupied apartment share",
+ "aggregate_by_locality":"مدارس لكل ألف ساكن، مساحة خضراء لكل شخص | schools per 1000 or green space per resident",
+ "compare_housing":"مقارنة المساكن المأهولة والسكن المخطط ومساحة البنايات | compare housing footprints and residential land by locality",
+ "compare_green_space":"مقارنة المساحات الخضراء وحصة الفرد وتداخل الحدائق | compare green areas per resident and park overlap",
+ "education_and_schools":"طلبة المرحلة الأساسية في المحافظة مع خريطة مدارس | basic stage enrolment with map of pilot schools",
+}

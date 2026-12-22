@@ -1,0 +1,19 @@
+[
+  {
+    "distance_m": 500,
+    "area_m2": 1711722.91,
+    "planning_scope": "national context"
+  },
+  {
+    "distance_m": 800,
+    "area_m2": 963403.63,
+    "planning_scope": "national context",
+    "first_locality": "Al Bireh",
+    "framing_bounds": [
+      35.19383521300006,
+      31.881323672000065,
+      35.25106700200007,
+      31.942816280000038
+    ]
+  }
+]

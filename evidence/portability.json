@@ -1,0 +1,103 @@
+{
+  "status": "Fresh Windows environment, live data and Chrome startup verified for this release",
+  "test_platform": "Windows with a pre-existing 64-bit Python 3.13 and Ollama",
+  "fresh_archive_extraction": {
+    "path_test": "Spaces and Arabic characters",
+    "initial_venv": false,
+    "initial_project_setup_state": false,
+    "initial_official_snapshots": false,
+    "pip_cache_disabled": true,
+    "pinned_packages": 80,
+    "pip_check": "pass",
+    "official_data_consent": "Supplied explicitly to the test launcher",
+    "GeoMOLG": "live import passed",
+    "UNDP": "live import passed",
+    "LLM_inference": "pass",
+    "MCP_stdio": "pass"
+  },
+  "empty_model_store": {
+    "status": "pass",
+    "temporary_store_initially_empty": true,
+    "owned_ollama_service_started": true,
+    "model_download_verified": true,
+    "real_inference_verified": true,
+    "owned_service_stopped": true
+  },
+  "fresh_environment_mcp_screening": [
+    {
+      "distance_m": 500,
+      "area_m2": 1711722.91,
+      "feature_count": 262,
+      "first_locality": null
+    },
+    {
+      "distance_m": 800,
+      "area_m2": 963403.63,
+      "feature_count": 1,
+      "first_locality": "Al Bireh"
+    }
+  ],
+  "winget_catalogue": {
+    "Python.Python.3.13": "Python Software Foundation",
+    "Ollama.Ollama": "Ollama"
+  },
+  "not_exercised": [
+    "Software installation prompts on Windows with both Python and Ollama absent",
+    "Python 3.12 end-to-end installation",
+    "Visible default-browser launch in the headless automation runs"
+  ],
+  "clean_windows_environment": "Unavailable; Windows Sandbox was not installed",
+  "system_dependencies": "Installed Python, Ollama and the browser use normal Windows installation locations. The application's environment, official cache and index are project-local.",
+  "cached_relaunch": {
+    "status": "pass",
+    "planning_index_rebuilt_from_reviewed_legend": true,
+    "dependencies_reinstalled": false,
+    "official_snapshots_reused": true,
+    "model_digest_reused": true,
+    "Git_QGIS_Docker_removed_from_test_PATH": true,
+    "browser": {
+      "status": "pass",
+      "browser": "Chrome via Playwright",
+      "viewport": [
+        1440,
+        950
+      ],
+      "checks": [
+        "normal Windows launch",
+        "header",
+        "map",
+        "chat",
+        "MCP direct analysis",
+        "GeoJSON control",
+        "Arabic layout",
+        "Arabic browser chat and real 500 m school screening",
+        "800 m Arabic follow-up"
+      ]
+    }
+  },
+  "notes": "A cold-browser export control needed a longer wait. The launcher now waits for Streamlit health before publishing its URL.",
+  "quality_release_fresh_install": {
+    "new_venv": true,
+    "package_cache_allowed": true,
+    "startup": {
+      "status": "pass",
+      "browser": "Chrome via Playwright",
+      "viewport": [
+        1440,
+        950
+      ],
+      "checks": [
+        "normal Windows launch",
+        "header",
+        "map",
+        "chat"
+      ]
+    },
+    "local_official_imports": [
+      "GeoMOLG land use",
+      "UNDP localities",
+      "municipal proposed roads"
+    ],
+    "genuine_inference_and_mcp": "pass"
+  }
+}

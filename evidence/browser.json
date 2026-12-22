@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "browser": "Chrome via Playwright",
+  "viewport": [
+    1440,
+    950
+  ],
+  "checks": [
+    "normal Windows launch",
+    "header",
+    "map",
+    "chat",
+    "MCP direct analysis",
+    "GeoJSON control",
+    "Arabic layout",
+    "Arabic browser chat and real 500 m school screening",
+    "800 m Arabic follow-up",
+    "synchronized slider and separate ranking"
+  ]
+}

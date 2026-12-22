@@ -1,0 +1,77 @@
+{
+  "version": "3.44.15-Solothurn",
+  "crs": "EPSG:32636",
+  "input": "Synthetic metric fixtures in qgis_check.py",
+  "checks": {
+    "school_buffer_m2": {
+      "qgis": 7848.375507617167,
+      "application": 7848.375507617166,
+      "difference": 1.8189894035458565e-12,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "residential_difference_m2": {
+      "qgis": 6574.797069006481,
+      "application": 6574.797069006486,
+      "difference": 4.547473508864641e-12,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "intersection_m2": {
+      "qgis": 4200.0,
+      "application": 4200.0,
+      "difference": 0.0,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "site_area_m2": {
+      "qgis": 10000.0,
+      "application": 10000.0,
+      "difference": 0.0,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "school_distance_m": {
+      "qgis": 5.0,
+      "application": 5.0,
+      "difference": 0.0,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "clipped_road_m": {
+      "qgis": 100.0,
+      "application": 100.0,
+      "difference": 0.0,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "osm_pilot_road_length_m": {
+      "qgis": 455358.47992749035,
+      "application": 455358.4799274903,
+      "difference": 5.820766091346741e-11,
+      "tolerance": 1e-06,
+      "status": "pass"
+    },
+    "local_residential_outside_500_m2": {
+      "qgis": 1711722.9122487074,
+      "application": 1711722.9122486836,
+      "difference": 2.3748725652694702e-08,
+      "tolerance": 0.1,
+      "status": "pass"
+    },
+    "local_residential_outside_800_m2": {
+      "qgis": 963403.6288163743,
+      "application": 963403.6288160046,
+      "difference": 3.6973506212234497e-07,
+      "tolerance": 0.1,
+      "status": "pass"
+    },
+    "official_proposed_road_length_m": {
+      "qgis": 56114.01349638388,
+      "application": 56114.01349638279,
+      "difference": 1.0913936421275139e-09,
+      "tolerance": 1e-06,
+      "status": "pass"
+    }
+  }
+}
